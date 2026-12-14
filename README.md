@@ -1,6 +1,6 @@
 # Rasido Food
 
-Aplikasi web pemesanan makanan online untuk satu rumah makan dengan tampilan *mobile-first* (bingkai layar HP `390 x 844 px` di desktop dan layar penuh di HP). Aplikasi ini memiliki dua peran (**Pelanggan** dan **Pemilik Rumah Makan**) yang terhubung ke satu database lokal bersama sehingga pesanan pelanggan langsung muncul di sisi pemilik.
+Aplikasi web pemesanan makanan online untuk satu rumah makan dengan tampilan *mobile-first*. Aplikasi ini memiliki dua peran (**Pelanggan** dan **Pemilik Rumah Makan**) yang terhubung ke satu database lokal bersama sehingga pesanan pelanggan langsung muncul di sisi pemilik.
 
 > **Catatan:** Aplikasi ini dibuat dengan *vibe coding* memakai **Antigravity** berdasarkan dokumen Spesifikasi Kebutuhan Perangkat Lunak (SKPL).
 
