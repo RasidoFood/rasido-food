@@ -1,0 +1,61 @@
+{
+  "menus": [
+    {
+      "id": "menu-1",
+      "nama": "Nasi Goreng Spesial",
+      "kategori": "Makanan",
+      "harga": 15000,
+      "gambar": "/images/nasi-goreng.jpg",
+      "rating": 4.5,
+      "habis": false
+    },
+    {
+      "id": "menu-2",
+      "nama": "Soto Banjar",
+      "kategori": "Makanan",
+      "harga": 15000,
+      "gambar": "/images/soto-banjar.jpg",
+      "rating": 4.5,
+      "habis": false
+    },
+    {
+      "id": "menu-3",
+      "nama": "Ayam Goreng",
+      "kategori": "Makanan",
+      "harga": 15000,
+      "gambar": "/images/ayam-goreng.jpg",
+      "rating": 4.5,
+      "habis": false
+    },
+    {
+      "id": "menu-4",
+      "nama": "Mie Goreng",
+      "kategori": "Makanan",
+      "harga": 15000,
+      "gambar": "/images/mie-goreng.jpg",
+      "rating": 4.3,
+      "habis": false
+    },
+    {
+      "id": "menu-5",
+      "nama": "Es Teh Manis",
+      "kategori": "Minuman",
+      "harga": 5000,
+      "gambar": "/images/es-teh.jpg",
+      "rating": 4.2,
+      "habis": false
+    },
+    {
+      "id": "menu-6",
+      "nama": "Es Jeruk",
+      "kategori": "Minuman",
+      "harga": 8000,
+      "gambar": "/images/es-jeruk.jpg",
+      "rating": 4.4,
+      "habis": true
+    }
+  ],
+  "orders": [],
+  "reviews": [],
+  "notifications": []
+}

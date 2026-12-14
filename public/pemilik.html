@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Rasido Food - Pemilik Rumah Makan</title>
+  <link rel="stylesheet" href="/styles.css" />
+</head>
+<body>
+  <div class="phone-bezel">
+    <div class="phone-screen">
+      <div class="phone-notch" aria-hidden="true"></div>
+
+      <div class="screen-scroll">
+        <!-- Header Pemilik -->
+        <header class="app-header">
+          <div>
+            <div class="header-title">Rasido Food</div>
+            <div class="header-subtitle">Pemilik Rumah Makan</div>
+          </div>
+          <div class="header-actions">
+            <a href="/" class="role-switch-btn">Ganti Peran</a>
+            <button id="ownerBellBtn" class="icon-btn" aria-label="Pesanan Baru">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M18 8a6 6 0 0 0-12 0c0 7-3 9-3 9h18s-3-2-3-9"></path>
+                <path d="M13.73 21a2 2 0 0 1-3.46 0"></path>
+              </svg>
+              <span id="newOrdersBadge" class="badge-dot" style="display:none;">0</span>
+            </button>
+          </div>
+        </header>
+
+        <main class="main-content">
+          <!-- TAB: PESANAN MASUK -->
+          <section id="tab-pesanan">
+            <h2 class="section-title">Pesanan Masuk</h2>
+
+            <div class="chip-row" id="statusChips">
+              <button class="chip active" data-status="Semua">Semua</button>
+              <button class="chip" data-status="Baru">Baru</button>
+              <button class="chip" data-status="Diproses">Diproses</button>
+              <button class="chip" data-status="Selesai">Selesai</button>
+            </div>
+
+            <div id="ownerOrdersList" class="card-list"></div>
+          </section>
+
+          <!-- TAB: KELOLA MENU -->
+          <section id="tab-menu" style="display:none;">
+            <div class="section-header-row">
+              <h2 class="section-title">Kelola Menu</h2>
+              <button id="addMenuBtn" class="btn-primary btn-sm">+ Tambah Menu</button>
+            </div>
+            <div id="ownerMenusList" class="card-list"></div>
+          </section>
+        </main>
+      </div>
+
+      <!-- Bottom Navigation Pemilik (2 tab) -->
+      <nav class="bottom-nav">
+        <button class="nav-item active" data-tab="pesanan">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M9 5H7a2 2 0 0 0-2 2v12a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V7a2 2 0 0 0-2-2h-2"></path>
+            <rect x="9" y="3" width="6" height="4" rx="1"></rect>
+            <line x1="9" y1="12" x2="15" y2="12"></line>
+            <line x1="9" y1="16" x2="13" y2="16"></line>
+          </svg>
+          <span>Pesanan</span>
+        </button>
+        <button class="nav-item" data-tab="menu">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"></path>
+            <path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"></path>
+          </svg>
+          <span>Kelola Menu</span>
+        </button>
+      </nav>
+
+      <!-- Modal Container -->
+      <div id="modalBackdrop" class="modal-backdrop">
+        <div class="modal-sheet">
+          <div class="modal-header">
+            <div id="modalTitle" class="modal-title">Judul</div>
+            <button id="modalClose" class="close-btn" aria-label="Tutup">&times;</button>
+          </div>
+          <div id="modalBody"></div>
+        </div>
+      </div>
+
+      <div id="toast" class="toast"></div>
+    </div>
+  </div>
+
+  <script src="/frame.js"></script>
+  <script src="/pemilik.js"></script>
+</body>
+</html>

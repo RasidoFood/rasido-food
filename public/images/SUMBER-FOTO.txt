@@ -1,0 +1,26 @@
+Daftar Sumber Foto Menu Rasido Food
+Semua foto diunduh dari Wikimedia Commons (lisensi bebas pakai) dan disimpan lokal di folder public/images/.
+
+1. nasi-goreng.jpg (Nasi Goreng Spesial)
+   - Sumber: https://commons.wikimedia.org/wiki/File:Nasi_goreng_indonesia.jpg
+   - Lisensi: CC BY-SA 4.0
+
+2. soto-banjar.jpg (Soto Banjar)
+   - Sumber: https://commons.wikimedia.org/wiki/File:Soto_Banjar_Bang_Amat.jpg
+   - Lisensi: CC BY 3.0
+
+3. ayam-goreng.jpg (Ayam Goreng)
+   - Sumber: https://commons.wikimedia.org/wiki/File:Ayam_goreng_kalasan.JPG
+   - Lisensi: CC BY-SA 3.0
+
+4. mie-goreng.jpg (Mie Goreng)
+   - Sumber: https://commons.wikimedia.org/wiki/File:Mie_goreng.jpg
+   - Lisensi: CC BY-SA 4.0
+
+5. es-teh.jpg (Es Teh Manis)
+   - Sumber: https://commons.wikimedia.org/wiki/File:Es_teh_manis.jpg
+   - Lisensi: CC BY 4.0
+
+6. es-jeruk.jpg (Es Jeruk)
+   - Sumber: https://commons.wikimedia.org/wiki/File:Glass_of_orange_juice_with_ice.jpeg
+   - Lisensi: CC0 (Public Domain)
